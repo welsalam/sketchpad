@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sketchpad</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="header">
+        <span>Sketchpad</span>
+    </div>
+    <div id="grid">
+    </div>
+    <div id="controls">
+        <div id="controls_content">
+            <div style="display: flex; justify-content: baseline;">
+                <input type="checkbox" id="gridCheckBox" value="yes" checked>
+                <label>Add Grid</label>
+            </div>
+            <div style="display: flex; justify-content: baseline;">
+                <input type="checkbox" id="rainbowCheckBox" value="yes">
+                <label>Colorful Shading</label>
+            </div>
+            <div style="display: flex; justify-content: baseline;">
+                <label for="volume">Grid Size:</label>
+                <input type="range" id="gridSize" name="volume" min="16" max="100" value="16" step="1"
+                    oninput="this.nextElementSibling.value = this.value">
+                <output>16</output>
+            </div>
+            <div style="display: flex; justify-content: baseline;">
+                <button id="clearGrid">Clear</button>
+            </div>
+        </div>
+    </div>
+    <div id="footer">
+        <p>Copyright &copy; The Odin Project 2026</p>
+    </div>
+</body>
+
+</html>
